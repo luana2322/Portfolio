@@ -41,7 +41,7 @@ export default function Footer({ content }: FooterProps) {
               </span>
             </a>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-sm">
-              Software Engineer specializing in Java, Spring Boot, React Native, Microservices & AI Integrations.
+              {content.ui.footer.tagline}
             </p>
           </div>
 
@@ -100,7 +100,8 @@ export default function Footer({ content }: FooterProps) {
               type="button"
               onClick={scrollToTop}
               className="p-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 text-white shadow-md shadow-sky-500/20 hover:scale-110 transition-transform cursor-pointer"
-              title="Scroll to Top"
+              title={content.ui.footer.scrollToTop}
+              aria-label={content.ui.footer.scrollToTop}
             >
               <ArrowUp className="w-4 h-4" />
             </button>
@@ -111,7 +112,7 @@ export default function Footer({ content }: FooterProps) {
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400 text-center sm:text-left">
           <p>{content.footer}</p>
           <p className="flex items-center gap-1">
-            Built with modern Next.js 15, React 19, Tailwind CSS & Framer Motion
+            {content.ui.footer.builtWith}
           </p>
         </div>
       </div>

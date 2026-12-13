@@ -44,6 +44,10 @@ export default function Home() {
     }
   }, []);
 
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
   const toggleDarkMode = () => {
     const nextDark = !darkMode;
     setDarkMode(nextDark);
@@ -60,18 +64,18 @@ export default function Home() {
     localStorage.setItem("lang", newLang);
   };
 
+  const currentContent = content[lang] || content.vi;
+
   if (!mounted) {
     return (
-      <div className="fixed inset-0 flex items-center justify-center bg-[#0b1329] text-sky-400">
+      <div className="fixed inset-0 flex items-center justify-center bg-background text-foreground">
         <div className="flex flex-col items-center gap-3">
           <div className="w-10 h-10 border-3 border-sky-500 border-t-transparent rounded-full animate-spin" />
-          <span className="text-xs uppercase font-mono tracking-widest text-slate-400">Loading Portfolio...</span>
+          <span className="text-xs uppercase font-mono tracking-widest text-slate-400">{currentContent.ui.common.loading}</span>
         </div>
       </div>
     );
   }
-
-  const currentContent = content[lang] || content.vi;
 
   return (
     <div className="min-h-screen relative bg-background text-foreground transition-colors duration-300">
@@ -84,6 +88,7 @@ export default function Home() {
         setLang={handleSetLang}
         nav={currentContent.nav}
         ctaText={currentContent.ctaContact}
+        ui={currentContent.ui}
       />
 
       {/* Main Content Sections */}

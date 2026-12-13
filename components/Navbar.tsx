@@ -11,6 +11,7 @@ import {
   Code2,
   ChevronDown
 } from "lucide-react";
+import type { LangContent } from "@/data/content";
 
 interface NavbarProps {
   title: string;
@@ -27,6 +28,7 @@ interface NavbarProps {
     contact: string;
   };
   ctaText: string;
+  ui: LangContent["ui"];
 }
 
 const languages = [
@@ -43,6 +45,7 @@ export default function Navbar({
   setLang,
   nav,
   ctaText,
+  ui,
 }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -84,7 +87,7 @@ export default function Navbar({
           <a
             href="#home"
             className="group flex items-center gap-2.5 focus:outline-none"
-            aria-label="Home"
+            aria-label={ui.common.home}
           >
             <div className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-sky-500 via-cyan-400 to-orange-400 p-[1.5px] transition-transform duration-300 group-hover:scale-105 shadow-md shadow-sky-500/20">
               <div className="flex h-full w-full items-center justify-center rounded-[10px] bg-white dark:bg-slate-900 text-sky-500 dark:text-sky-400 font-bold text-sm tracking-wider">
@@ -96,7 +99,7 @@ export default function Navbar({
                 {title}
               </span>
               <span className="text-[10px] uppercase font-semibold tracking-wider text-slate-500 dark:text-slate-400 hidden xs:inline">
-                Software Engineer
+                {ui.profile.role}
               </span>
             </div>
           </a>
@@ -122,7 +125,7 @@ export default function Navbar({
                 type="button"
                 onClick={() => setLangMenuOpen(!langMenuOpen)}
                 className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors cursor-pointer border border-slate-200 dark:border-white/5"
-                aria-label="Change Language"
+                aria-label={ui.common.changeLanguage}
               >
                 <span className="text-sm">{currentLangObj.flag}</span>
                 <span className="font-semibold">{currentLangObj.short}</span>
@@ -172,7 +175,7 @@ export default function Navbar({
               type="button"
               onClick={toggleDarkMode}
               className="p-2 rounded-xl text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors cursor-pointer border border-slate-200 dark:border-white/5"
-              aria-label="Toggle Dark Mode"
+              aria-label={ui.common.toggleTheme}
             >
               {darkMode ? (
                 <Sun className="w-4 h-4 text-amber-400 animate-spin-slow" />
@@ -195,7 +198,7 @@ export default function Navbar({
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="md:hidden p-2 rounded-xl text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors cursor-pointer border border-slate-200 dark:border-white/5"
-              aria-label="Toggle menu"
+              aria-label={ui.common.toggleMenu}
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>

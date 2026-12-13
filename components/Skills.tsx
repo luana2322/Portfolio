@@ -104,7 +104,7 @@ export default function Skills({ content }: SkillsProps) {
             className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-panel text-xs font-semibold text-sky-500 dark:text-sky-400 mb-3"
           >
             <Code2 className="w-3.5 h-3.5" />
-            <span>Tech Stack & Tools</span>
+            <span>{content.ui.sectionSkills}</span>
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 15 }}
@@ -137,7 +137,7 @@ export default function Skills({ content }: SkillsProps) {
                 : "glass-panel text-slate-600 dark:text-slate-300 hover:text-sky-500 dark:hover:text-sky-400"
             }`}
           >
-            Tất cả danh mục
+            {content.ui.allCategories}
           </button>
           {categories.map((cat, idx) => (
             <button

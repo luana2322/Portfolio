@@ -166,20 +166,20 @@ export default function Hero({ content }: HeroProps) {
             >
               <p className="text-xs uppercase font-bold tracking-widest text-slate-500 dark:text-slate-400 mb-3 flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-                Key Highlights
+                {content.ui.keyHighlights}
               </p>
               <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl glass-panel text-xs font-semibold text-slate-700 dark:text-slate-200 border-amber-500/30">
                   <Award className="w-4 h-4 text-amber-500" />
-                  <span>Tetote Hackathon 2024 (Rank #4)</span>
+                  <span>{content.ui.hero.hackathon}</span>
                 </div>
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl glass-panel text-xs font-semibold text-slate-700 dark:text-slate-200 border-emerald-500/30">
                   <CheckCircle2 className="w-4 h-4 text-emerald-500" />
-                  <span>HackerRank Certified</span>
+                  <span>{content.ui.hero.certification}</span>
                 </div>
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl glass-panel text-xs font-semibold text-slate-700 dark:text-slate-200 border-sky-500/30">
                   <span className="w-2 h-2 rounded-full bg-sky-500"></span>
-                  <span>GTM MEDIA AI Developer</span>
+                  <span>{content.ui.hero.currentRole}</span>
                 </div>
               </div>
             </motion.div>
@@ -230,14 +230,14 @@ export default function Hero({ content }: HeroProps) {
               <a
                 href={`mailto:${content.contact.email}`}
                 className="p-2.5 sm:p-3 rounded-xl glass-panel text-rose-500 hover:border-rose-500/50 hover:scale-105 transition-all duration-200"
-                aria-label="Email"
+                aria-label={content.ui.common.email}
               >
                 <Mail className="w-5 h-5" />
               </a>
               <a
                 href={`tel:${content.contact.phone}`}
                 className="p-2.5 sm:p-3 rounded-xl glass-panel text-emerald-500 hover:border-emerald-500/50 hover:scale-105 transition-all duration-200"
-                aria-label="Phone"
+                aria-label={content.ui.common.phone}
               >
                 <Phone className="w-5 h-5" />
               </a>
@@ -254,7 +254,7 @@ export default function Hero({ content }: HeroProps) {
             <div className="relative">
               {/* Outer decorative glow */}
               <div className="absolute -inset-2 bg-gradient-to-r from-sky-500/20 via-cyan-500/20 to-orange-500/20 rounded-3xl blur-xl opacity-75" />
-              <Terminal content={content} />
+              <Terminal key={content.greeting} content={content} />
             </div>
           </motion.div>
         </div>
@@ -263,7 +263,7 @@ export default function Hero({ content }: HeroProps) {
       {/* Floating Scroll Down Indicator */}
       <div className="absolute bottom-4 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-1.5 opacity-70 hover:opacity-100 transition-opacity">
         <span className="text-[10px] uppercase tracking-widest text-slate-400 font-semibold">
-          Scroll Down
+          {content.ui.hero.scrollDown}
         </span>
         <div className="w-5 h-9 rounded-full border-2 border-slate-400/50 dark:border-white/20 flex justify-center p-1">
           <div className="w-1.5 h-2.5 rounded-full bg-sky-500 animate-scroll-mouse" />

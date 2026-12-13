@@ -48,6 +48,7 @@ export default function About({ content }: AboutProps) {
       color: "from-violet-500 to-sky-500",
     },
   ];
+  const competencyIcons = [Cpu, Layers, Sparkles, Code2];
 
   return (
     <section id="about" className="scroll-mt-28 py-20 sm:py-28 relative overflow-hidden">
@@ -61,7 +62,7 @@ export default function About({ content }: AboutProps) {
             className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-panel text-xs font-semibold text-sky-500 dark:text-sky-400 mb-3"
           >
             <User className="w-3.5 h-3.5" />
-            <span>Overview & Profile</span>
+            <span>{content.ui.sectionOverview}</span>
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 15 }}
@@ -157,7 +158,7 @@ export default function About({ content }: AboutProps) {
                 </p>
                 <div className="inline-flex items-center gap-1.5 mt-2 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-500 text-xs font-semibold">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  <span>VKU Software Engineer</span>
+                  <span>{content.ui.profile.role}</span>
                 </div>
               </div>
 
@@ -168,7 +169,7 @@ export default function About({ content }: AboutProps) {
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="text-slate-400 block text-[11px]">Location</span>
+                    <span className="text-slate-400 block text-[11px]">{content.ui.profile.location}</span>
                     <span className="font-medium text-slate-700 dark:text-slate-200">{content.location}</span>
                   </div>
                 </div>
@@ -178,7 +179,7 @@ export default function About({ content }: AboutProps) {
                     <Calendar className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="text-slate-400 block text-[11px]">Age & Birthday</span>
+                    <span className="text-slate-400 block text-[11px]">{content.ui.profile.ageBirthday}</span>
                     <span className="font-medium text-slate-700 dark:text-slate-200">{content.ageGender}</span>
                   </div>
                 </div>
@@ -188,7 +189,7 @@ export default function About({ content }: AboutProps) {
                     <GraduationCap className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="text-slate-400 block text-[11px]">Education</span>
+                    <span className="text-slate-400 block text-[11px]">{content.ui.profile.education}</span>
                     <span className="font-medium text-slate-700 dark:text-slate-200">{content.education.school}</span>
                   </div>
                 </div>
@@ -198,8 +199,8 @@ export default function About({ content }: AboutProps) {
                     <Globe2 className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="text-slate-400 block text-[11px]">Languages</span>
-                    <span className="font-medium text-slate-700 dark:text-slate-200">Vietnamese, English, Japanese</span>
+                    <span className="text-slate-400 block text-[11px]">{content.ui.profile.languages}</span>
+                    <span className="font-medium text-slate-700 dark:text-slate-200">{content.ui.profile.languagesList}</span>
                   </div>
                 </div>
               </div>
@@ -212,14 +213,14 @@ export default function About({ content }: AboutProps) {
                   rel="noreferrer"
                   className="flex-1 inline-flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold text-slate-800 dark:text-slate-200 transition-colors"
                 >
-                  <span>GitHub Profile</span>
+                  <span>{content.ui.profile.githubProfile}</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
                 <a
                   href="#contact"
                   className="flex-1 inline-flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-600 text-xs font-semibold text-white shadow-md shadow-sky-500/20 transition-colors"
                 >
-                  <span>Connect</span>
+                  <span>{content.ui.profile.connect}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -236,65 +237,30 @@ export default function About({ content }: AboutProps) {
           >
             <div className="space-y-4">
               <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100">
-                Đam mê biến bài toán phức tạp thành hệ thống phần mềm tối ưu & đáng tin cậy
+                {content.ui.profile.headline}
               </h3>
               <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
                 {content.about}
               </p>
               <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-                Với nền tảng vững chắc về khoa học máy tính và kinh nghiệm thực chiến từ các doanh nghiệp công nghệ, tôi tập trung vào việc viết mã nguồn sạch (Clean Code), áp dụng mô hình phân tán Microservices, chuẩn hóa RESTful APIs và tối ưu hóa hệ cơ sở dữ liệu lớn.
+                {content.ui.profile.summary}
               </p>
             </div>
 
             {/* Core Competencies Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-              <div className="p-4 rounded-2xl glass-panel border border-slate-200/70 dark:border-white/5 space-y-2">
-                <div className="w-8 h-8 rounded-xl bg-sky-500/10 text-sky-500 flex items-center justify-center font-bold">
-                  <Cpu className="w-4 h-4" />
-                </div>
-                <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">
-                  Backend & Microservices
-                </h4>
-                <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                  Thiết kế API an toàn, xử lý bất đồng bộ, phân tán dữ liệu với Spring Boot, FastAPI, MySQL, MongoDB và Docker.
-                </p>
-              </div>
-
-              <div className="p-4 rounded-2xl glass-panel border border-slate-200/70 dark:border-white/5 space-y-2">
-                <div className="w-8 h-8 rounded-xl bg-cyan-500/10 text-cyan-500 flex items-center justify-center font-bold">
-                  <Layers className="w-4 h-4" />
-                </div>
-                <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">
-                  Cross-Platform Apps
-                </h4>
-                <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                  Xây dựng ứng dụng di động bản địa mượt mà trên iOS & Android bằng React Native và Flutter với UI/UX hiện đại.
-                </p>
-              </div>
-
-              <div className="p-4 rounded-2xl glass-panel border border-slate-200/70 dark:border-white/5 space-y-2">
-                <div className="w-8 h-8 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center font-bold">
-                  <Sparkles className="w-4 h-4" />
-                </div>
-                <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">
-                  AI Integration & Automation
-                </h4>
-                <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                  Tích hợp các mô hình học máy (Machine Learning / XGBoost) và API AI tạo sinh (GenAI) vào quy trình thực tế.
-                </p>
-              </div>
-
-              <div className="p-4 rounded-2xl glass-panel border border-slate-200/70 dark:border-white/5 space-y-2">
-                <div className="w-8 h-8 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center font-bold">
-                  <Code2 className="w-4 h-4" />
-                </div>
-                <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">
-                  Clean Architecture
-                </h4>
-                <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                  Tuân thủ các nguyên lý SOLID, mẫu thiết kế phần mềm (Design Patterns), CI/CD tự động và tiêu chuẩn kiểm thử kỹ lưỡng.
-                </p>
-              </div>
+              {content.ui.profile.competencies.map((item, index) => {
+                const Icon = competencyIcons[index];
+                return (
+                  <div key={item.title} className="p-4 rounded-2xl glass-panel border border-slate-200/70 dark:border-white/5 space-y-2">
+                    <div className="w-8 h-8 rounded-xl bg-sky-500/10 text-sky-500 flex items-center justify-center font-bold">
+                      <Icon className="w-4 h-4" />
+                    </div>
+                    <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">{item.title}</h4>
+                    <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">{item.description}</p>
+                  </div>
+                );
+              })}
             </div>
 
             {/* Bottom Actions */}
@@ -303,7 +269,7 @@ export default function About({ content }: AboutProps) {
                 href="#experience"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-sky-500 to-cyan-500 hover:from-sky-600 hover:to-cyan-600 shadow-md shadow-sky-500/20 hover:-translate-y-0.5 transition-all duration-200 text-sm"
               >
-                <span>Xem Kinh Nghiệm Chi Tiết</span>
+                <span>{content.ui.profile.viewExperience}</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
 
@@ -312,7 +278,7 @@ export default function About({ content }: AboutProps) {
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-slate-700 dark:text-slate-300 glass-panel hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-all duration-200 text-sm"
               >
                 <Download className="w-4 h-4 text-sky-500" />
-                <span>Trao đổi CV qua Email</span>
+                <span>{content.ui.profile.discussResume}</span>
               </a>
             </div>
           </motion.div>

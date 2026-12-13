@@ -1,3 +1,5 @@
+import { uiTranslations, type UiContent } from "@/data/ui";
+
 export interface Project {
   id: string;
   name: string;
@@ -43,6 +45,7 @@ export interface SkillCategory {
 }
 
 export interface LangContent {
+  ui: UiContent;
   greeting: string;
   title: string;
   roles: string[];
@@ -133,6 +136,7 @@ export interface LangContent {
 
 export const content: Record<string, LangContent> = {
   vi: {
+    ui: uiTranslations.vi,
     greeting: "Xin chào, tôi là",
     title: "Thái Nguyễn Bảo Luân",
     roles: [
@@ -499,6 +503,7 @@ export const content: Record<string, LangContent> = {
     },
   },
   en: {
+    ui: uiTranslations.en,
     greeting: "Hi, I'm",
     title: "Thai Nguyen Bao Luan",
     roles: [
@@ -865,6 +870,7 @@ export const content: Record<string, LangContent> = {
     },
   },
   ja: {
+    ui: uiTranslations.ja,
     greeting: "こんにちは、",
     title: "タイ・グエン・バオ・ルアン",
     roles: [

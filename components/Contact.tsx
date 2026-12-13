@@ -81,7 +81,7 @@ export default function Contact({ content }: ContactProps) {
             className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-panel text-xs font-semibold text-sky-500 dark:text-sky-400 mb-3"
           >
             <Send className="w-3.5 h-3.5" />
-            <span>Get in Touch</span>
+            <span>{content.ui.sectionContact}</span>
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 15 }}
@@ -113,7 +113,7 @@ export default function Contact({ content }: ContactProps) {
                 </h3>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-500 text-xs font-semibold">
                   <Clock className="w-3.5 h-3.5" />
-                  <span>Phản hồi trong vòng 24 giờ</span>
+                  <span>{content.ui.contact.responseTime}</span>
                 </div>
               </div>
 
@@ -126,7 +126,7 @@ export default function Contact({ content }: ContactProps) {
                       <Mail className="w-5 h-5" />
                     </div>
                     <div>
-                      <span className="text-xs text-slate-400 block font-medium">Email</span>
+                    <span className="text-xs text-slate-400 block font-medium">{content.ui.common.email}</span>
                       <a
                         href={`mailto:${content.contact.email}`}
                         className="text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-sky-500 transition-colors"
@@ -139,7 +139,8 @@ export default function Contact({ content }: ContactProps) {
                     type="button"
                     onClick={() => copyToClipboard(content.contact.email, "email")}
                     className="p-2 rounded-xl text-slate-400 hover:text-sky-500 hover:bg-white dark:hover:bg-slate-700 transition-colors"
-                    title="Copy Email"
+                    title={copiedField === "email" ? content.contactForm.copied : content.ui.contact.copyEmail}
+                    aria-label={copiedField === "email" ? content.contactForm.copied : content.ui.contact.copyEmail}
                   >
                     {copiedField === "email" ? (
                       <Check className="w-4 h-4 text-emerald-500" />
@@ -156,7 +157,7 @@ export default function Contact({ content }: ContactProps) {
                       <Phone className="w-5 h-5" />
                     </div>
                     <div>
-                      <span className="text-xs text-slate-400 block font-medium">Số điện thoại / Zalo</span>
+                      <span className="text-xs text-slate-400 block font-medium">{content.ui.common.phone} / Zalo</span>
                       <a
                         href={`tel:${content.contact.phone}`}
                         className="text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-500 transition-colors"
@@ -169,7 +170,8 @@ export default function Contact({ content }: ContactProps) {
                     type="button"
                     onClick={() => copyToClipboard(content.contact.phone, "phone")}
                     className="p-2 rounded-xl text-slate-400 hover:text-emerald-500 hover:bg-white dark:hover:bg-slate-700 transition-colors"
-                    title="Copy Phone"
+                    title={copiedField === "phone" ? content.contactForm.copied : content.ui.contact.copyPhone}
+                    aria-label={copiedField === "phone" ? content.contactForm.copied : content.ui.contact.copyPhone}
                   >
                     {copiedField === "phone" ? (
                       <Check className="w-4 h-4 text-emerald-500" />
@@ -185,7 +187,7 @@ export default function Contact({ content }: ContactProps) {
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs text-slate-400 block font-medium">Địa chỉ</span>
+                    <span className="text-xs text-slate-400 block font-medium">{content.ui.contact.address}</span>
                     <span className="text-sm font-semibold text-slate-700 dark:text-slate-200">
                       {content.location}
                     </span>
@@ -196,7 +198,7 @@ export default function Contact({ content }: ContactProps) {
               {/* Social Channels Row */}
               <div className="pt-4 border-t border-slate-200/60 dark:border-white/10">
                 <span className="text-xs uppercase font-bold tracking-wider text-slate-400 block mb-3">
-                  Kênh trao đổi trực tiếp
+                  {content.ui.contact.directChannels}
                 </span>
                 <div className="grid grid-cols-4 gap-2">
                   <a

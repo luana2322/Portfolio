@@ -54,7 +54,7 @@ export default function ExperienceCertifications({ content }: ExperienceProps) {
             className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-panel text-xs font-semibold text-sky-500 dark:text-sky-400 mb-3"
           >
             <Briefcase className="w-3.5 h-3.5" />
-            <span>Career Path</span>
+            <span>{content.ui.sectionCareer}</span>
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 15 }}
@@ -323,7 +323,7 @@ export default function ExperienceCertifications({ content }: ExperienceProps) {
                           scrolling="no"
                           src={`https://www.credly.com/embedded_badge/${badgeId}`}
                           className="w-[150px] h-[270px] border-0"
-                          title="Credly Verified Digital Credential"
+                          title={content.ui.experience.credentialAria}
                         />
                       </div>
                       <a
@@ -332,7 +332,7 @@ export default function ExperienceCertifications({ content }: ExperienceProps) {
                         rel="noopener noreferrer"
                         className="mt-3 inline-flex items-center gap-1 text-[11px] font-bold text-sky-500 dark:text-sky-400 hover:underline"
                       >
-                        <span>Verify Credly</span>
+                        <span>{content.ui.experience.verifyCredential}</span>
                         <ExternalLink className="w-3 h-3" />
                       </a>
                     </div>
