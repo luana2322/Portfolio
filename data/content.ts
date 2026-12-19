@@ -155,7 +155,7 @@ export const content: Record<string, LangContent> = {
     stats: {
       experience: "2+",
       experienceLabel: "Năm kinh nghiệm thực tế",
-      projects: "7+",
+      projects: "8+",
       projectsLabel: "Dự án đã hoàn thành",
       awards: "Top 4",
       awardsLabel: "Tetote Hackathon 2024",
@@ -362,9 +362,24 @@ export const content: Record<string, LangContent> = {
     projectsFilterAll: "Tất cả",
     projects: [
       {
+        id: "ai-retail-assistant",
+        name: "AI Operations Assistant for Small Retailers",
+        image: "/images/project-ai-retail-assistant.png",
+        tech: ["Spring Boot", "FastAPI", "LangChain", "React", "PostgreSQL", "Docker", "Tailwind CSS"],
+        desc: "Hệ thống Trợ lý AI ứng dụng Mô hình Ngôn ngữ Lớn (LLMs) hỗ trợ quản lý & vận hành cửa hàng Điện Nước, Thiết bị Vệ sinh và Gạch men: tự động nhắc nợ công trình, cảnh báo nhập kho và gợi ý phối ghép combo.",
+        category: "ai",
+        link: "https://github.com/luana2322/Applying-Large-Language-Models-to-Build-an-AI-Operations-Assistant-for-Small-Retailers",
+        highlights: [
+          "Tích hợp FastAPI + LangChain Agent với LLM Tool Calling giúp phân tích doanh thu và hỏi đáp vận hành bằng tiếng Việt tự nhiên.",
+          "Quản lý công nợ công trình thông minh, quy đổi đơn vị kho hàng và gợi ý phối màu gạch men – combo thiết bị vệ sinh tại POS.",
+          "Kiến trúc đa dịch vụ Spring Boot 3, PostgreSQL 15 và React 19 đóng gói hoàn chỉnh bằng Docker Compose.",
+        ],
+        featured: true,
+      },
+      {
         id: "fyn",
         name: "FYN - Find Your Network",
-        image: "/images/FYN-Find-Your-Network-Live-Your-World.png",
+        image: "/images/project-fyn.png",
         tech: ["Microservices", "Spring Boot", "FastAPI", "Flutter", "MinIO", "Docker", "REST API"],
         desc: "Mạng xã hội thế hệ mới xây dựng theo kiến trúc Microservices hiện đại, hỗ trợ chia sẻ khoảnh khắc, tương tác cộng đồng và lưu trữ tệp tin đa phương tiện với MinIO phân tán.",
         category: "fullstack",
@@ -379,7 +394,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "social-purchase",
         name: "Social Media Purchase Behavior Analysis",
-        image: "/images/social-media-purchase.png",
+        image: "/images/project-social-purchase.png",
         tech: ["Python", "XGBoost", "Spring Boot", "Next.js", "PostgreSQL", "Docker", "Jupyter"],
         desc: "Nền tảng SaaS phân tích và dự đoán hành vi mua hàng trực tuyến dựa trên mô hình máy học XGBoost được huấn luyện trên dữ liệu thương mại điện tử và tương tác mạng xã hội.",
         category: "ai",
@@ -394,7 +409,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "etechplaza",
         name: "E-TechPlaza E-Commerce",
-        image: "/images/e-techplaza.png",
+        image: "/images/project-etechplaza.png",
         tech: ["Java", "Spring Boot", "MySQL", "Thymeleaf", "JavaScript", "HTML5/CSS3"],
         desc: "Hệ thống quản lý và bán hàng công nghệ trực tuyến toàn diện với phân quyền chi tiết, giỏ hàng, thanh toán và bảng điều khiển quản trị viên thông minh.",
         category: "backend",
@@ -408,7 +423,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "hivehub",
         name: "HiveHub Community App",
-        image: "/images/hivehub.png",
+        image: "/images/project-hivehub.png",
         tech: ["Java", "Spring Boot", "React Native", "MySQL", "JWT", "REST API"],
         desc: "Ứng dụng di động kết nối cộng đồng người dùng địa phương, thảo luận nhóm, tìm kiếm sự kiện và tương tác xã hội trực tiếp.",
         category: "mobile",
@@ -422,7 +437,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "fitmeet",
         name: "FitMeet - Fitness Video Calls",
-        image: "/images/fitmeet.png",
+        image: "/images/project-fitmeet.png",
         tech: ["Java", "Spring Boot", "WebRTC", "Android XML", "Socket.io"],
         desc: "Ứng dụng hội nghị truyền hình trực tuyến chuyên biệt cho huấn luyện thể dục thể thao với truyền phát video độ trễ cực thấp sử dụng giao thức WebRTC.",
         category: "mobile",
@@ -436,7 +451,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "usermanage",
         name: "User Management with MinIO",
-        image: "/images/user-manage-spring-mongodb-minio.png",
+        image: "/images/project-usermanage.png",
         tech: ["Spring Boot", "MongoDB", "Flutter", "MinIO", "Docker"],
         desc: "Ứng dụng quản lý hồ sơ và dữ liệu người dùng nâng cao, kết hợp cơ sở dữ liệu MongoDB NoSQL và hệ thống lưu trữ đối tượng đám mây MinIO.",
         category: "fullstack",
@@ -450,7 +465,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "snakegame",
         name: "Retro Classic Snake Game",
-        image: "/images/snake game.png",
+        image: "/images/project-snakegame.png",
         tech: ["JavaScript", "HTML5 Canvas", "CSS3", "Audio API"],
         desc: "Tựa game rắn săn mồi cổ điển mang phong cách hiện đại với hiệu ứng đồ họa bắt mắt, hệ thống tính điểm và âm thanh sống động.",
         category: "fullstack",
@@ -522,7 +537,7 @@ export const content: Record<string, LangContent> = {
     stats: {
       experience: "2+",
       experienceLabel: "Years Practical Experience",
-      projects: "7+",
+      projects: "8+",
       projectsLabel: "Completed Projects",
       awards: "Top 4",
       awardsLabel: "Tetote Hackathon 2024",
@@ -729,9 +744,24 @@ export const content: Record<string, LangContent> = {
     projectsFilterAll: "All",
     projects: [
       {
+        id: "ai-retail-assistant",
+        name: "AI Operations Assistant for Small Retailers",
+        image: "/images/project-ai-retail-assistant.png",
+        tech: ["Spring Boot", "FastAPI", "LangChain", "React", "PostgreSQL", "Docker", "Tailwind CSS"],
+        desc: "LLM-powered AI Operations Assistant for electrical, plumbing, and sanitary ware retailers—automating contractor debt reminders, inventory restock alerts, and sanitary combo recommendations.",
+        category: "ai",
+        link: "https://github.com/luana2322/Applying-Large-Language-Models-to-Build-an-AI-Operations-Assistant-for-Small-Retailers",
+        highlights: [
+          "FastAPI + LangChain Agent with LLM Tool Calling for natural-language revenue analytics and operations Q&A.",
+          "Smart contractor debt tracking, unit-conversion inventory management, and POS tile & sanitary combo recommendations.",
+          "Multi-service architecture built with Spring Boot 3, PostgreSQL 15, and React 19, containerized via Docker Compose.",
+        ],
+        featured: true,
+      },
+      {
         id: "fyn",
         name: "FYN - Find Your Network",
-        image: "/images/FYN-Find-Your-Network-Live-Your-World.png",
+        image: "/images/project-fyn.png",
         tech: ["Microservices", "Spring Boot", "FastAPI", "Flutter", "MinIO", "Docker", "REST API"],
         desc: "Next-generation social networking platform engineered with a decoupled Microservices architecture, distributed media storage via MinIO, and cross-platform Flutter client.",
         category: "fullstack",
@@ -746,7 +776,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "social-purchase",
         name: "Social Media Purchase Behavior Analysis",
-        image: "/images/social-media-purchase.png",
+        image: "/images/project-social-purchase.png",
         tech: ["Python", "XGBoost", "Spring Boot", "Next.js", "PostgreSQL", "Docker", "Jupyter"],
         desc: "SaaS predictive analytics platform leveraging trained XGBoost machine learning models on fused e-commerce and social engagement datasets.",
         category: "ai",
@@ -761,7 +791,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "etechplaza",
         name: "E-TechPlaza E-Commerce",
-        image: "/images/e-techplaza.png",
+        image: "/images/project-etechplaza.png",
         tech: ["Java", "Spring Boot", "MySQL", "Thymeleaf", "JavaScript", "HTML5/CSS3"],
         desc: "Comprehensive e-commerce and inventory management system with role-based authorization, cart checkout, and an administrative metrics dashboard.",
         category: "backend",
@@ -775,7 +805,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "hivehub",
         name: "HiveHub Community App",
-        image: "/images/hivehub.png",
+        image: "/images/project-hivehub.png",
         tech: ["Java", "Spring Boot", "React Native", "MySQL", "JWT", "REST API"],
         desc: "Local community engagement mobile app enabling localized group discussions, meetup coordination, and social interaction.",
         category: "mobile",
@@ -789,7 +819,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "fitmeet",
         name: "FitMeet - Fitness Video Calls",
-        image: "/images/fitmeet.png",
+        image: "/images/project-fitmeet.png",
         tech: ["Java", "Spring Boot", "WebRTC", "Android XML", "Socket.io"],
         desc: "Interactive fitness video conferencing platform enabling low-latency live coach-to-client workouts via WebRTC streaming.",
         category: "mobile",
@@ -803,7 +833,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "usermanage",
         name: "User Management with MinIO",
-        image: "/images/user-manage-spring-mongodb-minio.png",
+        image: "/images/project-usermanage.png",
         tech: ["Spring Boot", "MongoDB", "Flutter", "MinIO", "Docker"],
         desc: "Enterprise user directory and asset storage application pairing MongoDB document database with MinIO S3-compatible cloud bucket.",
         category: "fullstack",
@@ -817,7 +847,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "snakegame",
         name: "Retro Classic Snake Game",
-        image: "/images/snake game.png",
+        image: "/images/project-snakegame.png",
         tech: ["JavaScript", "HTML5 Canvas", "CSS3", "Audio API"],
         desc: "Arcade classic snake game reimagined with modern 60fps canvas graphics, responsive controls, and high-score tracking.",
         category: "fullstack",
@@ -889,7 +919,7 @@ export const content: Record<string, LangContent> = {
     stats: {
       experience: "2年+",
       experienceLabel: "実務・インターン経験",
-      projects: "7+",
+      projects: "8+",
       projectsLabel: "完成したプロジェクト",
       awards: "Top 4",
       awardsLabel: "Tetote ハッカソン 2024",
@@ -1096,9 +1126,24 @@ export const content: Record<string, LangContent> = {
     projectsFilterAll: "すべて",
     projects: [
       {
+        id: "ai-retail-assistant",
+        name: "AI Operations Assistant for Small Retailers",
+        image: "/images/project-ai-retail-assistant.png",
+        tech: ["Spring Boot", "FastAPI", "LangChain", "React", "PostgreSQL", "Docker", "Tailwind CSS"],
+        desc: "電気・水道・衛生設備小売店向けのLLM搭載AI業務支援アシスタント。工事売掛金の自動督促、在庫補充アラート、タイル・衛生設備のセット提案を実現。",
+        category: "ai",
+        link: "https://github.com/luana2322/Applying-Large-Language-Models-to-Build-an-AI-Operations-Assistant-for-Small-Retailers",
+        highlights: [
+          "FastAPI + LangChain AgentとLLM Tool Callingにより、自然言語での売上分析と業務Q&Aを実現。",
+          "工事別の売掛金管理、単位変換対応の在庫管理、POSでのタイル配色・設備セット提案を統合。",
+          "Spring Boot 3、PostgreSQL 15、React 19のマルチサービス構成をDocker Composeでコンテナ化。",
+        ],
+        featured: true,
+      },
+      {
         id: "fyn",
         name: "FYN - Find Your Network",
-        image: "/images/FYN-Find-Your-Network-Live-Your-World.png",
+        image: "/images/project-fyn.png",
         tech: ["Microservices", "Spring Boot", "FastAPI", "Flutter", "MinIO", "Docker", "REST API"],
         desc: "マイクロサービスアーキテクチャを採用した新世代ソーシャルネットワーキングアプリ。FlutterフロントエンドとMinIO分散メディアストレージを統合。",
         category: "fullstack",
@@ -1113,7 +1158,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "social-purchase",
         name: "Social Media Purchase Behavior Analysis",
-        image: "/images/social-media-purchase.png",
+        image: "/images/project-social-purchase.png",
         tech: ["Python", "XGBoost", "Spring Boot", "Next.js", "PostgreSQL", "Docker", "Jupyter"],
         desc: "eコマースとSNSデータを統合し、機械学習モデル（XGBoost）を用いて購買行動を予測するSaaSプラットフォーム。",
         category: "ai",
@@ -1128,7 +1173,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "etechplaza",
         name: "E-TechPlaza E-Commerce",
-        image: "/images/e-techplaza.png",
+        image: "/images/project-etechplaza.png",
         tech: ["Java", "Spring Boot", "MySQL", "Thymeleaf", "JavaScript", "HTML5/CSS3"],
         desc: "きめ細やかな権限管理、ショッピングカート、決済、管理者ダッシュボードを備えた総合オンライン販売管理システム。",
         category: "backend",
@@ -1142,7 +1187,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "hivehub",
         name: "HiveHub Community App",
-        image: "/images/hivehub.png",
+        image: "/images/project-hivehub.png",
         tech: ["Java", "Spring Boot", "React Native", "MySQL", "JWT", "REST API"],
         desc: "地域コミュニティをつなぐモバイルアプリ。グループディスカッション、イベント情報共有、タイムライン機能を提供。",
         category: "mobile",
@@ -1156,7 +1201,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "fitmeet",
         name: "FitMeet - Fitness Video Calls",
-        image: "/images/fitmeet.png",
+        image: "/images/project-fitmeet.png",
         tech: ["Java", "Spring Boot", "WebRTC", "Android XML", "Socket.io"],
         desc: "フィットネス指導に特化したオンラインビデオ通話アプリ。WebRTCプロトコルを活用した超低遅延リアルタイム映像配信。",
         category: "mobile",
@@ -1170,7 +1215,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "usermanage",
         name: "User Management with MinIO",
-        image: "/images/user-manage-spring-mongodb-minio.png",
+        image: "/images/project-usermanage.png",
         tech: ["Spring Boot", "MongoDB", "Flutter", "MinIO", "Docker"],
         desc: "MongoDBとS3互換MinIOオブジェクトストレージを組み合わせたユーザー情報＆大容量ファイル管理アプリケーション。",
         category: "fullstack",
@@ -1184,7 +1229,7 @@ export const content: Record<string, LangContent> = {
       {
         id: "snakegame",
         name: "Retro Classic Snake Game",
-        image: "/images/snake game.png",
+        image: "/images/project-snakegame.png",
         tech: ["JavaScript", "HTML5 Canvas", "CSS3", "Audio API"],
         desc: "HTML5 Canvasで構築された現代風クラシックスネークゲーム。滑らかな描画とスコアランキング機能を実装。",
         category: "fullstack",
